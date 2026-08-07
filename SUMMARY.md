@@ -79,6 +79,7 @@
   * [Prime tokens](technical-reference/reference-technical-articles/prime.md)
   * [DeviationBoundedOracle](technical-reference/reference-technical-articles/deviation-bounded-oracle.md)
   * [FlashLoan](technical-reference/reference-technical-articles/flashloan-core-pool.md)
+  * [Jump Rate Interest Rate Curve](technical-reference/reference-technical-articles/jump-rate-interest-rate-curve.md)
   * [Risk Stewards](technical-reference/reference-technical-articles/risk-stewards.md)
   * [Shortfall and auctions](technical-reference/reference-technical-articles/shortfall-and-auctions.md)
   * [TokenBuyback Contract](technical-reference/reference-technical-articles/token-converters.md)
