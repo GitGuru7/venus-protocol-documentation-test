@@ -30,6 +30,7 @@
 * [Resilient Price Oracle](risk/resilient-price-oracle.md)
 * [Protection Mode](risk/protection-mode.md)
 * [Interest Rate Model](risk/interest-rate-model.md)
+* [Core Pool Risk Parameters](docs/risk-parameters.md)
 * [Risk Fund and Shortfall Handling](risk/risk-fund-and-shortfall-handling.md)
 * [Risk Management](risk/risk-management.md)
 * [Risk Oracle & Risk Stewards](risk/risk-oracle-and-risk-stewards.md)
